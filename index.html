@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Web Dev reviewer</title>
-<meta name="claude:search" content="An interactive web development reviewer: a practice quiz that explains every answer, flashcards, highlighted study notes with every acronym spelled out and an A to Z acronym list, and lab checklists with grading rubrics. It covers the SDLC, requirements engineering, system design, verification and validation, deployment and maintenance, Git and local servers, HTML and CSS, JavaScript and the DOM, PHP forms and sessions, and SQL with PDO. A sky-blue header band over white study cards with yellow highlighter marks, like a quiz app or an Anki-style flashcard deck.">
+<meta name="claude:search" content="An interactive web development reviewer: a practice quiz that explains every answer, flashcards, highlighted study notes with every acronym spelled out and an A to Z acronym list. It covers the SDLC, requirements engineering, system design, verification and validation, deployment and maintenance, Git and local servers, HTML and CSS, JavaScript and the DOM, PHP forms and sessions, and SQL with PDO. A sky-blue header band over white study cards with yellow highlighter marks, like a quiz app or an Anki-style flashcard deck.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600&display=swap">
@@ -146,19 +146,6 @@ select{font-size:16px;min-height:44px;padding:6px 10px;border:1px solid var(--li
 .vm i{border-top:2px dashed var(--mut);opacity:.6}
 .vm .vb{grid-template-columns:1fr;justify-items:center}
 .vm .vb b{background:var(--acc);color:#10223a;border-radius:12px;padding:6px 18px}
-.intro{color:var(--mut);margin:18px 0 0}
-.labs{display:grid;gap:24px;margin-top:16px;max-width:860px}
-.lab{background:var(--soft);border-radius:20px;padding:clamp(18px,3vw,30px)}
-.lab h2{font-size:clamp(24px,3vw,30px);margin-bottom:10px}
-.lab h3{font-size:18px;margin:22px 0 6px}
-.check{list-style:none;margin:0;padding:0}
-.check label{display:flex;gap:12px;align-items:flex-start;padding:8px 0;min-height:44px;cursor:pointer}
-.check input{flex:none;width:22px;height:22px;margin:1px 0 0;accent-color:var(--acc)}
-.check input:checked+span{color:var(--mut);text-decoration:line-through}
-.rub>div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;margin:10px 0}
-.rub .trk{grid-column:1/-1;height:10px;background:var(--bg)}
-.rub b{font:600 20px/1 Outfit,Inter,sans-serif}
-.ded{margin:14px 0 0;font-size:15px}
 .flag{background:var(--accs);border-radius:12px;padding:12px 14px;font-size:15px;margin:14px 0 0}
 footer.top{padding-block:28px}
 footer p{margin:0;max-width:80ch;font-size:15px}
@@ -214,12 +201,12 @@ mark{background:var(--hl);color:inherit;border-radius:4px;padding:0 3px;-webkit-
 <header class="top">
  <div class="wrap">
   <h1>Web Dev reviewer</h1>
-  <p class="lede">Practice questions that explain every answer, flashcards, highlighted notes and lab checklists, built from your reviewers and lab handouts.</p>
+  <p class="lede">Practice questions that explain every answer, flashcards and highlighted notes, built from your reviewers and the lessons in your lab handouts.</p>
   <div class="figs"><p><b id="nq">0</b>practice questions</p><p><b id="nf">0</b>flashcards</p><p><b id="nt">10</b>topics</p></div>
  </div>
 </header>
 <nav id="tabs" aria-label="Views"><div class="wrap">
- <a href="#quiz" id="t-quiz">Quiz</a><a href="#cards" id="t-cards">Flashcards</a><a href="#notes" id="t-notes">Notes</a><a href="#labs" id="t-labs">Labs</a>
+ <a href="#quiz" id="t-quiz">Quiz</a><a href="#cards" id="t-cards">Flashcards</a><a href="#notes" id="t-notes">Notes</a>
 </div></nav>
 <main>
 
@@ -473,7 +460,7 @@ mark{background:var(--hl);color:inherit;border-radius:4px;padding:0 3px;-webkit-
   </article>
 
   <article class="note" id="n-git">
-   <h2>Local server &amp; Git (Lab 1): your laptop becomes a server, Git becomes a time machine</h2>
+   <h2>Local server &amp; Git: your laptop becomes a server, Git becomes a time machine</h2>
    <div class="grid">
     <div class="box"><h4>Visual Studio Code (VS Code), an Integrated Development Environment (IDE)</h4><p>Notepad is a kitchen knife; an IDE is the whole chef's kitchen. <b>Syntax highlighting</b> color-codes code so typos stand out, <mark><b>IntelliSense</b> predicts and suggests code as you type</mark>, the <b>integrated terminal</b> runs commands without switching windows, and <b>extensions</b> add features.</p></div>
     <div class="box"><h4>Laragon or XAMPP</h4><p><mark>Turns your laptop into a mini hosting server</mark> with Apache, PHP (Hypertext Preprocessor) and MySQL, so you can test before going online. <mark>Laragon is Windows-only but faster; XAMPP runs on Windows, Linux and Mac.</mark> The name XAMPP stands for cross-platform (X), Apache, MariaDB/MySQL, PHP and Perl.</p></div>
@@ -527,7 +514,7 @@ git push -u origin dev                    # upload the branch to GitHub</code></
   </article>
 
   <article class="note" id="n-html">
-   <h2>HTML &amp; CSS (Lab 2): HTML is the skeleton, CSS is the clothing</h2>
+   <h2>HTML &amp; CSS: HTML is the skeleton, CSS is the clothing</h2>
    <div class="pair">
     <div><h4>HyperText Markup Language (HTML): structure and content</h4><p>It tells the browser <mark>what exists on the page</mark>: headings, paragraphs, images, menus, sections.</p></div>
     <div><h4>Cascading Style Sheets (CSS): look and position</h4><p>They control <mark>how elements look and where they sit</mark>. Link the file from the head: <code>&lt;link rel="stylesheet" href="css/style.css"&gt;</code>.</p></div>
@@ -585,8 +572,7 @@ git push -u origin dev                    # upload the branch to GitHub</code></
    <p><b>Semantic HTML</b> means <mark>tags that describe the content's purpose</mark> (<code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;section&gt;</code>, <code>&lt;footer&gt;</code>) instead of <code>&lt;div&gt;</code> for everything, so the page's structure is easier to understand. <b>Comments</b> such as <code>&lt;!-- Hero Section --&gt;</code> don't show on the page, but <mark>anyone can read them with Inspect</mark>, so never put private information in one.</p>
    <h3>CSS rules and selectors</h3>
    <p>A rule is <mark><code>selector { property: value; }</code></mark>. In <code>h1 { color: white; }</code>, <code>h1</code> is the selector, <code>color</code> the property and <code>white</code> the value.</p>
-   <div class="code"><div class="cbar"><span>css/style.css: the selector types Lab 2 requires</span><button type="button" class="copy">Copy</button></div><pre><code>* { box-sizing: border-box; }       /* universal: every element */
-p { color: blue; }                  /* element: every &lt;p&gt; */
+   <div class="code"><div class="cbar"><span>css/style.css: the five selector types</span><button type="button" class="copy">Copy</button></div><pre><code>p { color: blue; }                  /* element: every &lt;p&gt; */
 .my-button { padding: 10px; }       /* class: reusable on many elements */
 #features { padding: 40px; }        /* ID: one unique element */
 h1, h2, p { color: #333; }          /* grouped: commas */
@@ -595,7 +581,7 @@ h1, h2, p { color: #333; }          /* grouped: commas */
     <div><h4>Class: <code>.name</code></h4><p><mark>Reusable.</mark> Use it when several elements share a style.</p></div>
     <div><h4>ID: <code>#name</code></h4><p><mark>Unique.</mark> One element per page, like a password input or the features section.</p></div>
    </div>
-   <p>Grouped selectors use <mark>commas</mark> to share one style; nested (descendant) selectors use <mark>a space</mark>: "find this element inside that one". Lab 2 requires the universal selector <code>*</code> even though the tutorial doesn't cover it.</p>
+   <p>Grouped selectors use <mark>commas</mark> to share one style; nested (descendant) selectors use <mark>a space</mark>: "find this element inside that one".</p>
    <h3>Variables, layout and states</h3>
    <div class="code"><div class="cbar"><span>CSS variables</span><button type="button" class="copy">Copy</button></div><pre><code>:root {
   --primary: #ff4655;
@@ -626,9 +612,9 @@ button { background: var(--primary); color: var(--text); }</code></pre></div>
   .gallery { grid-template-columns: 1fr; }
   nav { flex-direction: column; }
 }</code></pre></div>
-   <p><mark><code>max-width: 600px</code> means "600px wide or narrower"</mark>, so each rule switches on as the screen shrinks. Lab 2 needs <mark>at least these two media queries</mark>.</p>
+   <p><mark><code>max-width: 600px</code> means "600px wide or narrower"</mark>, so each rule switches on as the screen shrinks.</p>
    <h3>Figma</h3>
-   <p>Sign up with an email or Google, click <b>Design</b> to start a file, then <b>Share</b> → <mark>"Anyone with the link" with "Can view"</mark>, so the design can be graded.</p>
+   <p>Sign up with an email or Google, click <b>Design</b> to start a file, then <b>Share</b> → <mark>"Anyone with the link" with "Can view"</mark> to share it publicly.</p>
    <h3>Mix-ups</h3>
    <ul class="mix">
     <li><b>class vs id:</b> <code>.</code> and reusable vs <code>#</code> and unique.</li>
@@ -640,7 +626,7 @@ button { background: var(--primary); color: var(--text); }</code></pre></div>
   </article>
 
   <article class="note" id="n-js">
-   <h2>JavaScript &amp; the DOM (Lab 3): make the page react</h2>
+   <h2>JavaScript &amp; the DOM: make the page react</h2>
    <div class="grid">
     <div class="box"><h4>HyperText Markup Language (HTML)</h4><p>Defines the content.</p></div>
     <div class="box"><h4>Cascading Style Sheets (CSS)</h4><p>Specifies the layout.</p></div>
@@ -649,7 +635,7 @@ button { background: var(--primary); color: var(--text); }</code></pre></div>
    <h3>Adding JavaScript</h3>
    <div class="pair">
     <div><h4>Inline</h4><p>Code inside a <code>&lt;script&gt;</code> tag in the HTML, usually right before <code>&lt;/body&gt;</code>.</p></div>
-    <div><h4>External</h4><p><code>&lt;script src="script.js"&gt;&lt;/script&gt;</code>, better for bigger projects. <mark>Lab 3 allows only external scripts.</mark></p></div>
+    <div><h4>External</h4><p><code>&lt;script src="script.js"&gt;&lt;/script&gt;</code>, better for bigger projects.</p></div>
    </div>
    <p>Put the script <mark>right before <code>&lt;/body&gt;</code>, so the page's content loads and renders first</mark>. Test the link with <code>alert("Javascript file linked successfully!");</code>: <code>alert()</code> shows a popup message.</p>
    <h3>The DOM</h3>
@@ -681,7 +667,7 @@ function toggleDarkMode() {
     <div class="box"><h4><code>onmouseover</code> / <code>onmouseout</code></h4><p>The cursor <mark>enters / leaves</mark> the element: show and hide a burger's ingredients.</p></div>
     <div class="box"><h4><code>onchange</code></h4><p><mark>The element's value changed</mark>, as in a dropdown or search bar: swap the Breakfast menu for Lunch.</p></div>
    </div>
-   <p>Lab 3 needs <mark>at least 4 different event types and at least 4 functions</mark> that use DOM selection and make visible changes. W3Schools and Mozilla Developer Network (MDN) list more events, like <code>onkeydown</code>.</p>
+   <p>W3Schools and Mozilla Developer Network (MDN) list more events, like <code>onkeydown</code>.</p>
    <h3>Mix-ups</h3>
    <ul class="mix">
     <li><b>Method vs property:</b> an action with parentheses, <code>getElementById()</code>, vs a value you get or set, <code>.innerHTML</code>.</li>
@@ -692,7 +678,7 @@ function toggleDarkMode() {
   </article>
 
   <article class="note" id="n-php">
-   <h2>PHP forms &amp; sessions (Lab 4): the server receives, checks and remembers</h2>
+   <h2>PHP forms &amp; sessions: the server receives, checks and remembers</h2>
    <p>Laragon (or XAMPP) bundles Apache, PHP (Hypertext Preprocessor) and MariaDB/MySQL; the name XAMPP stands for cross-platform (X), Apache, MariaDB/MySQL, PHP and Perl. Start Apache (and MySQL), then open <code>http://localhost/</code>, which maps to your web root (<code>C:\laragon\www\</code> or <code>htdocs</code>). A <code>test.php</code> containing <code>&lt;?php phpinfo(); ?&gt;</code> opened at <code>http://localhost/test.php</code> prints PHP's configuration, for debugging, verifying settings and comparing environments. <mark>Double-clicking a .php file only shows text, because no server ran it.</mark></p>
    <h3>What happens when a .php page is requested</h3>
    <ol class="flow">
@@ -793,7 +779,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
   </article>
 
   <article class="note" id="n-sql">
-   <h2>SQL &amp; PDO (Lab 5): sessions forget, databases remember</h2>
+   <h2>SQL &amp; PDO: sessions forget, databases remember</h2>
    <div class="pair">
     <div><h4>$_SESSION</h4><p><mark>Memory-based and temporary</mark>: server memory linked to one browser's cookie. Gone when the session ends, the cache is cleared, or the user switches device.</p></div>
     <div><h4>SQL database</h4><p><mark>Disk-based and permanent</mark>, shared across all users, devices and sessions. Survives server restarts, crashes and reboots.</p></div>
@@ -862,7 +848,7 @@ if (isset($_POST['delete'])) {
 // READ: no user input, so query() is fine
 $tasks = $pdo-&gt;query("SELECT * FROM tasks")-&gt;fetchAll(PDO::FETCH_ASSOC);
 ?&gt;</code></pre></div>
-   <div class="code"><div class="cbar"><span>Printing the list: one way to write it (the handout leaves this to you)</span><button type="button" class="copy">Copy</button></div><pre><code>&lt;?php foreach ($tasks as $task): ?&gt;
+   <div class="code"><div class="cbar"><span>Printing the list: one way to write it</span><button type="button" class="copy">Copy</button></div><pre><code>&lt;?php foreach ($tasks as $task): ?&gt;
   &lt;li&gt;
     &lt;?= htmlspecialchars($task['task_name']) ?&gt; (&lt;?= $task['status'] ?&gt;)
     &lt;form method="POST"&gt;
@@ -943,206 +929,9 @@ $tasks = $pdo-&gt;query("SELECT * FROM tasks")-&gt;fetchAll(PDO::FETCH_ASSOC);
  </div>
 </section>
 
-<section id="v-labs" class="view" hidden>
- <div class="wrap">
-  <nav class="secnav scroll" aria-label="Labs"><a href="#l-1">Lab 1: Git</a><a href="#l-2">Lab 2: HTML &amp; CSS</a><a href="#l-3">Lab 3: JavaScript</a><a href="#l-4">Lab 4: PHP</a><a href="#l-5">Lab 5: SQL</a></nav>
-  <p class="intro">Tick items as you finish them. Ticks are saved in this browser only. <mark>Highlighted</mark> items are the exact counts and names the handouts ask for.</p>
-  <div class="labs">
-   <article class="lab" id="l-1">
-    <h2>Lab 1: local server and team Git workflow</h2>
-    <p>Set up Visual Studio Code (VS Code), Git and Laragon or XAMPP (cross-platform, Apache, MariaDB/MySQL, PHP, Perl), run Apache on your laptop, then practice the branch, pull request and merge cycle as a group in one shared repository.</p>
-    <h3>Setup from the module</h3>
-    <ul class="check">
-     <li><label><input type="checkbox" id="l1-tools"><span>VS Code, Git, and Laragon or XAMPP installed</span></label></li>
-     <li><label><input type="checkbox" id="l1-apache"><span>Apache running, and your group's folder in <code>C:\laragon\www\</code> opens at <code>http://localhost/&lt;folder&gt;/index.html</code></span></label></li>
-     <li><label><input type="checkbox" id="l1-git"><span><code>git init</code>, a <code>.gitignore</code>, <code>git remote add origin</code>, and a <code>dev</code> branch pushed to GitHub</span></label></li>
-    </ul>
-    <h3>Group activity requirements</h3>
-    <ul class="check">
-     <li><label><input type="checkbox" id="l1-r1"><span>Each member has a branch named <mark><code>feature/lastname-firstname</code></mark>, like <code>feature/delacruz-johnmichael</code></span></label></li>
-     <li><label><input type="checkbox" id="l1-r2"><span>Each member runs a local Apache server after syncing the repository</span></label></li>
-     <li><label><input type="checkbox" id="l1-r3"><span>Each feature branch is committed and pushed</span></label></li>
-     <li><label><input type="checkbox" id="l1-r4"><span>Each feature branch goes through a pull (merge) request</span></label></li>
-     <li><label><input type="checkbox" id="l1-r5"><span><mark>At least one feature branch deleted</mark></span></label></li>
-    </ul>
-    <p class="mut">The Lab 1 handout gives no point breakdown.</p>
-    <h3>Submit</h3>
-    <ul class="check">
-     <li><label><input type="checkbox" id="l1-s1"><span>Google Drive folder named <code>&lt;section&gt;_&lt;group&gt;_WebApp_Lab1</code></span></label></li>
-     <li><label><input type="checkbox" id="l1-s2"><span>Video proof of collaboration</span></label></li>
-     <li><label><input type="checkbox" id="l1-s3"><span>Docs file from the template, with the <mark>public</mark> repository link</span></label></li>
-     <li><label><input type="checkbox" id="l1-s4"><span>Screenshot of the working localhost site</span></label></li>
-    </ul>
-    <p class="ded">Deductions: late, −10%. Not following the submission criteria, −2% (for example, no video proof, or a zip file instead of a Drive link).</p>
-   </article>
-   <article class="lab" id="l-2">
-    <h2>Lab 2: game landing page with Figma, HTML and CSS</h2>
-    <p>Design a responsive single-page landing page for a video game of your choice in Figma, then build it. It's a heavy activity, so split the roles (designer, programmer).</p>
-    <h3>Workspace</h3>
-    <ul class="check">
-     <li><label><input type="checkbox" id="l2-dir"><span>Project folder in <code>C:\laragon\www\</code> (or <code>htdocs</code>)</span></label></li>
-     <li><label><input type="checkbox" id="l2-repo"><span>New public GitHub repository</span></label></li>
-     <li><label><input type="checkbox" id="l2-files"><span><code>index.html</code> and <code>css/style.css</code></span></label></li>
-     <li><label><input type="checkbox" id="l2-figma"><span>Figma design file shared as <mark>"Anyone with the link can view"</mark></span></label></li>
-    </ul>
-    <h3>Page content</h3>
-    <ul class="check">
-     <li><label><input type="checkbox" id="l2-c1"><span>Hero: the game's title, a short pitch, and a call-to-action button like "Play Now"</span></label></li>
-     <li><label><input type="checkbox" id="l2-c2"><span>Features: gameplay mechanics, game modes or lore</span></label></li>
-     <li><label><input type="checkbox" id="l2-c3"><span>Media gallery: screenshots, character art or concept art</span></label></li>
-     <li><label><input type="checkbox" id="l2-c4"><span>Footer: developer credits, community links, copyright</span></label></li>
-    </ul>
-    <h3>HyperText Markup Language (HTML)</h3>
-    <ul class="check">
-     <li><label><input type="checkbox" id="l2-h1"><span>Standard HTML5 structure: <code>&lt;html&gt;</code>, <code>&lt;head&gt;</code>, <code>&lt;body&gt;</code></span></label></li>
-     <li><label><input type="checkbox" id="l2-h2"><span>Semantic tags: <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;section&gt;</code>, <code>&lt;footer&gt;</code></span></label></li>
-     <li><label><input type="checkbox" id="l2-h3"><span>A <code>&lt;title&gt;</code>, plus <mark>at least 3 headers, 3 paragraphs, 1 list and 3 images with alt</mark></span></label></li>
-    </ul>
-    <h3>Cascading Style Sheets (CSS)</h3>
-    <ul class="check">
-     <li><label><input type="checkbox" id="l2-k1"><span>Brand colors as variables in <code>:root</code>, used across buttons, accents and backgrounds</span></label></li>
-     <li><label><input type="checkbox" id="l2-k2"><span>Stylesheet organized with <code>/* comments */</code></span></label></li>
-     <li><label><input type="checkbox" id="l2-k3"><span><mark>At least one of each selector</mark>: universal <code>*</code>, class, ID, grouped (<code>h1, h2</code>), nested (<code>div p</code>)</span></label></li>
-     <li><label><input type="checkbox" id="l2-k4"><span>Grid for the features or gallery; Flexbox for the nav or header</span></label></li>
-     <li><label><input type="checkbox" id="l2-k5"><span>Pseudo-classes, like <code>a:hover</code> and <code>button:focus</code></span></label></li>
-     <li><label><input type="checkbox" id="l2-k6"><span><mark>Two media queries</mark>: <code>(max-width: 600px)</code> for phones and <code>(max-width: 1024px)</code> for tablets</span></label></li>
-    </ul>
-    <h3>Grading: 100 points</h3>
-    <div class="rub">
-     <div><span>CSS styling &amp; organization: external CSS, selectors, variables, comments</span><b>25</b><span class="trk"><span class="hi" style="width:100%"></span></span></div>
-     <div><span>HTML structure &amp; content: semantic tags, required content, alt text</span><b>20</b><span class="trk"><span style="width:80%"></span></span></div>
-     <div><span>Layout &amp; responsiveness: Flexbox, Grid, media queries</span><b>20</b><span class="trk"><span style="width:80%"></span></span></div>
-     <div><span>Functionality &amp; code quality: working links and images, correct paths, readable code</span><b>20</b><span class="trk"><span style="width:80%"></span></span></div>
-     <div><span>Design &amp; prototype: the Figma design reflects the page</span><b>15</b><span class="trk"><span style="width:60%"></span></span></div>
-    </div>
-    <h3>Submit</h3>
-    <ul class="check">
-     <li><label><input type="checkbox" id="l2-s1"><span>Google Drive folder named <code>&lt;section&gt;_Group&lt;#&gt;_WebApp_Lab2</code></span></label></li>
-     <li><label><input type="checkbox" id="l2-s2"><span>Video proof of collaboration</span></label></li>
-     <li><label><input type="checkbox" id="l2-s3"><span>Docs file with the public repository link <mark>and the Figma link</mark></span></label></li>
-     <li><label><input type="checkbox" id="l2-s4"><span>Screenshot of the working page</span></label></li>
-    </ul>
-    <p class="ded">Deductions: late, −10%. Not following the submission criteria, −2%.</p>
-   </article>
-   <article class="lab" id="l-3">
-    <h2>Lab 3: restaurant menu website with JavaScript</h2>
-    <p>Your team acts as a web agency: brand a restaurant or café and build its site. There's no set layout, but use the Flexbox, Grid and responsive skills from Lab 2.</p>
-    <h3>Workspace</h3>
-    <ul class="check">
-     <li><label><input type="checkbox" id="l3-dir"><span>Project folder in <code>C:\laragon\www\</code> (or <code>htdocs</code>)</span></label></li>
-     <li><label><input type="checkbox" id="l3-repo"><span>New public GitHub repository</span></label></li>
-     <li><label><input type="checkbox" id="l3-files"><span><code>index.html</code>, <code>style.css</code>, <code>js/script.js</code></span></label></li>
-    </ul>
-    <h3>Website</h3>
-    <ul class="check">
-     <li><label><input type="checkbox" id="l3-w1"><span>Unique branding: a name, a vibe and a consistent visual identity</span></label></li>
-     <li><label><input type="checkbox" id="l3-w2"><span><mark>At least a Home page and a Menu page</mark></span></label></li>
-     <li><label><input type="checkbox" id="l3-w3"><span>Semantic tags and clear class and id names, so the script can find elements</span></label></li>
-     <li><label><input type="checkbox" id="l3-w4"><span><code>:root</code> variables for the brand colors</span></label></li>
-     <li><label><input type="checkbox" id="l3-w5"><span>Responsive on phones, where people check menus</span></label></li>
-    </ul>
-    <h3>JavaScript</h3>
-    <ul class="check">
-     <li><label><input type="checkbox" id="l3-j1"><span><mark>No inline <code>&lt;script&gt;</code> logic</mark>: all of it goes in the external <code>script.js</code></span></label></li>
-     <li><label><input type="checkbox" id="l3-j2"><span><mark>At least 4 different event types</mark>, like <code>onclick</code>, <code>onmouseover</code>, <code>onmouseout</code>, <code>onchange</code></span></label></li>
-     <li><label><input type="checkbox" id="l3-j3"><span><mark>At least 4 functions</mark> that use Document Object Model (DOM) selection, like <code>document.getElementById()</code></span></label></li>
-     <li><label><input type="checkbox" id="l3-j4"><span>Every function makes a clear, visible change on the page</span></label></li>
-    </ul>
-    <h3>Grading: 100 points</h3>
-    <div class="rub">
-     <div><span>JavaScript DOM &amp; integration: the external script is linked and DOM methods are used</span><b>25</b><span class="trk"><span class="hi" style="width:100%"></span></span></div>
-     <div><span>Interactivity &amp; event logic: onclick events that change at least two properties, like <code>.innerHTML</code> and <code>.style</code></span><b>25</b><span class="trk"><span class="hi" style="width:100%"></span></span></div>
-     <div><span>HyperText Markup Language (HTML) structure &amp; Cascading Style Sheets (CSS) styling: semantic tags, <code>:root</code> variables, responsive layout</span><b>20</b><span class="trk"><span style="width:80%"></span></span></div>
-     <div><span>Functionality &amp; code quality: readable code, clear names, working links, few console errors</span><b>15</b><span class="trk"><span style="width:60%"></span></span></div>
-     <div><span>Design &amp; creativity: unique branding and an engaging layout</span><b>15</b><span class="trk"><span style="width:60%"></span></span></div>
-    </div>
-    <h3>Submit</h3>
-    <ul class="check">
-     <li><label><input type="checkbox" id="l3-s1"><span>Google Drive folder named <code>&lt;group&gt;_WebApp_Lab3</code></span></label></li>
-     <li><label><input type="checkbox" id="l3-s2"><span>Video proof of collaboration</span></label></li>
-     <li><label><input type="checkbox" id="l3-s3"><span>Docs file with the public repository link</span></label></li>
-     <li><label><input type="checkbox" id="l3-s4"><span>Screenshot of the working page</span></label></li>
-    </ul>
-    <p class="ded">Deductions: late, −10%. Not following the submission criteria, −2%.</p>
-   </article>
-   <article class="lab" id="l-4">
-    <h2>Lab 4: to-do list with PHP sessions</h2>
-    <p>A simple task manager that can create, read, update and delete tasks stored in <code>$_SESSION</code>. No database yet.</p>
-    <h3>Workspace</h3>
-    <ul class="check">
-     <li><label><input type="checkbox" id="l4-dir"><span>Project folder in <code>C:\laragon\www\</code> (or <code>htdocs</code>)</span></label></li>
-     <li><label><input type="checkbox" id="l4-repo"><span>New public GitHub repository</span></label></li>
-     <li><label><input type="checkbox" id="l4-files"><span><code>index.php</code> (main page), <code>style.css</code>, <code>js/script.js</code></span></label></li>
-    </ul>
-    <h3>Technical requirements</h3>
-    <ul class="check">
-     <li><label><input type="checkbox" id="l4-r1"><span><mark><code>session_start()</code></mark> keeps tasks across page reloads</span></label></li>
-     <li><label><input type="checkbox" id="l4-r2"><span>Create, read, update and delete tasks inside <code>$_SESSION</code></span></label></li>
-     <li><label><input type="checkbox" id="l4-r3"><span><mark>Self-submitting form with <code>method="POST"</code></mark></span></label></li>
-     <li><label><input type="checkbox" id="l4-r4"><span>Inputs read from <code>$_POST</code> and <mark>validated before saving</mark></span></label></li>
-     <li><label><input type="checkbox" id="l4-r5"><span>A PHP (Hypertext Preprocessor) loop outputs the task list into the HyperText Markup Language (HTML)</span></label></li>
-     <li><label><input type="checkbox" id="l4-r6"><span>Clean, semantic HTML with an external, responsive stylesheet</span></label></li>
-     <li><label><input type="checkbox" id="l4-r7"><span>External JavaScript file for basic Document Object Model (DOM) event handling</span></label></li>
-    </ul>
-    <h3>Grading: 100 points</h3>
-    <div class="rub">
-     <div><span>PHP form handling &amp; logic: POST handling, <code>$_POST</code>, server-side validation</span><b>30</b><span class="trk"><span class="hi" style="width:100%"></span></span></div>
-     <div><span>PHP sessions &amp; state management</span><b>25</b><span class="trk"><span style="width:83.3%"></span></span></div>
-     <div><span>Dynamic response rendering: PHP loops and echo tags</span><b>25</b><span class="trk"><span style="width:83.3%"></span></span></div>
-     <div><span>HTML structure &amp; Cascading Style Sheets (CSS) layout</span><b>10</b><span class="trk"><span style="width:33.3%"></span></span></div>
-     <div><span>JavaScript interactivity</span><b>10</b><span class="trk"><span style="width:33.3%"></span></span></div>
-    </div>
-    <h3>Submit</h3>
-    <ul class="check">
-     <li><label><input type="checkbox" id="l4-s1"><span>Google Drive folder named <code>&lt;group&gt;_WebApp_Lab4</code></span></label></li>
-     <li><label><input type="checkbox" id="l4-s2"><span>Screenshots of proof of collaboration</span></label></li>
-     <li><label><input type="checkbox" id="l4-s3"><span>Docs file from the template, with the public repository link</span></label></li>
-     <li><label><input type="checkbox" id="l4-s4"><span>Screenshot of the working page</span></label></li>
-    </ul>
-    <p class="ded">Deductions: late, −10%. Not following the submission criteria, −2% (for example, no video proof, or a zip file instead of a Drive link).</p>
-   </article>
-   <article class="lab" id="l-5">
-    <h2>Lab 5: move the to-do list into MySQL</h2>
-    <p>Refactor your Lab 4 code: remove session storage and replace it with persistent MySQL operations through PHP Data Objects (PDO).</p>
-    <h3>Technical requirements</h3>
-    <ul class="check">
-     <li><label><input type="checkbox" id="l5-r1"><span>MySQL database and table to store tasks</span></label></li>
-     <li><label><input type="checkbox" id="l5-r2"><span>Dedicated PDO connection module (<code>db.php</code>) with error handling</span></label></li>
-     <li><label><input type="checkbox" id="l5-r3"><span>Create: form submission inserts new tasks</span></label></li>
-     <li><label><input type="checkbox" id="l5-r4"><span>Read: query the tasks and render them on the page</span></label></li>
-     <li><label><input type="checkbox" id="l5-r5"><span>Update: change a task's state, such as toggling completed</span></label></li>
-     <li><label><input type="checkbox" id="l5-r6"><span>Delete: remove a task from the table</span></label></li>
-     <li><label><input type="checkbox" id="l5-r7"><span><mark>Prepared statements (<code>prepare</code> + <code>execute</code>) for database operations</mark></span></label></li>
-     <li><label><input type="checkbox" id="l5-r8"><span>State-changing actions use POST</span></label></li>
-     <li><label><input type="checkbox" id="l5-r9"><span>Database output sanitized against cross-site scripting (XSS)</span></label></li>
-     <li><label><input type="checkbox" id="l5-r10"><span>External Cascading Style Sheets (CSS) kept for a clean layout</span></label></li>
-     <li><label><input type="checkbox" id="l5-r11"><span>External JavaScript for interactivity, such as a delete confirmation</span></label></li>
-    </ul>
-    <p class="flag">The handout's own read example uses <code>$pdo-&gt;query()</code> because no user input goes in, while the requirements ask for prepared statements for all database operations. Using <code>prepare()</code> and <code>execute()</code> for the SELECT too satisfies both.</p>
-    <h3>Grading: 100 points</h3>
-    <div class="rub">
-     <div><span>Structured Query Language (SQL) CRUD (Create, Read, Update, Delete) logic: INSERT, SELECT, UPDATE and DELETE replace <code>$_SESSION</code></span><b>30</b><span class="trk"><span class="hi" style="width:100%"></span></span></div>
-     <div><span>PDO database connection: task_db table and a working db.php</span><b>25</b><span class="trk"><span style="width:83.3%"></span></span></div>
-     <div><span>Security &amp; prepared statements, actions through POST forms</span><b>25</b><span class="trk"><span style="width:83.3%"></span></span></div>
-     <div><span>HyperText Markup Language (HTML) and CSS layout</span><b>10</b><span class="trk"><span style="width:33.3%"></span></span></div>
-     <div><span>JavaScript interactivity</span><b>10</b><span class="trk"><span style="width:33.3%"></span></span></div>
-    </div>
-    <h3>Submit</h3>
-    <ul class="check">
-     <li><label><input type="checkbox" id="l5-s1"><span>Google Drive folder named <code>&lt;group&gt;_WebApp_Lab5</code></span></label></li>
-     <li><label><input type="checkbox" id="l5-s2"><span>Screenshots of proof of collaboration</span></label></li>
-     <li><label><input type="checkbox" id="l5-s3"><span>Docs file from the template, with the public repository link</span></label></li>
-     <li><label><input type="checkbox" id="l5-s4"><span><mark>The .sql file included in the repository</mark></span></label></li>
-     <li><label><input type="checkbox" id="l5-s5"><span>Screenshot of the working page</span></label></li>
-    </ul>
-    <p class="ded">Deductions: late, −10%. Not following the submission criteria, −2% (for example, a zip file instead of a Drive link, or a missing SQL file or repository).</p>
-   </article>
-  </div>
- </div>
-</section>
 </main>
 
-<footer class="top"><div class="wrap"><p>Sources: your two Web Development reviewers and the COMP016 Lab Activity 1 to 5 handouts. The lecture video on construction, verification and validation (V&amp;V), deployment and maintenance had no transcript, so those topics follow your reviewers.</p></div></footer>
+<footer class="top"><div class="wrap"><p>Sources: your two Web Development reviewers and the lessons in the COMP016 Lab Activity 1 to 5 handouts. The lecture video on construction, verification and validation (V&amp;V), deployment and maintenance had no transcript, so those topics follow your reviewers.</p></div></footer>
 
 <script type="text/plain" id="qbank">
 ## sdlc
@@ -1811,7 +1600,7 @@ $tasks = $pdo-&gt;query("SELECT * FROM tasks")-&gt;fetchAll(PDO::FETCH_ASSOC);
 - Nowhere; it can't submit
 - Always to index.php
 - To localhost with GET
-= That's how Lab 4's self-submitting index.php works.
+= So one page can both show the form and handle what it sends.
 
 ? `$_POST['email']` is empty even though the user typed an email. Why?
 | <input type="text" id="email">
@@ -1964,17 +1753,10 @@ $tasks = $pdo-&gt;query("SELECT * FROM tasks")-&gt;fetchAll(PDO::FETCH_ASSOC);
 - `$_SESSIONS`
 - `$SESSION`
 - `$_session`
-= The Lab 4 handout's heading writes "$_SESSIONS", but the real superglobal has no S at the end.
-
-? Which category is worth the most points in Lab 4's rubric?
-+ PHP form handling & logic (30)
-- PHP sessions & state management (25)
-- Dynamic response rendering (25)
-- JavaScript interactivity (10)
-= 25 sessions + 30 form handling + 25 dynamic rendering + 10 HTML/CSS + 10 JavaScript = 100.
+= The lesson's heading writes "$_SESSIONS", but the real superglobal has no S at the end.
 
 ## sql
-? Why did Lab 5 replace $_SESSION with a database?
+? Why move the to-do list from $_SESSION into a database?
 + Sessions are temporary and tied to one browser; a database is permanent and shared
 - Sessions can't store arrays
 - Databases don't need a server
@@ -2028,7 +1810,7 @@ $tasks = $pdo-&gt;query("SELECT * FROM tasks")-&gt;fetchAll(PDO::FETCH_ASSOC);
 - They are identical
 - VARCHAR stores numbers; TEXT stores words
 - TEXT is limited to 255 characters
-= Lab 5 uses VARCHAR(255) for task_name and TEXT for task_description.
+= The lesson's tasks table uses VARCHAR(255) for task_name and TEXT for task_description.
 
 ? In CRUD (Create, Read, Update, Delete), which Structured Query Language (SQL) statement is "Read"?
 + SELECT
@@ -2070,7 +1852,7 @@ $tasks = $pdo-&gt;query("SELECT * FROM tasks")-&gt;fetchAll(PDO::FETCH_ASSOC);
 - Hides all database errors
 - Returns rows as associative arrays
 - Closes the connection after each query
-= Lab 5's db.php wraps the connection in try/catch and calls die() with the error message.
+= The lesson's db.php wraps the connection in try/catch and calls die() with the error message.
 
 ? What does `PDO::FETCH_ASSOC` do?
 + Returns rows as arrays keyed by column name, like $row['task_name']
@@ -2101,7 +1883,7 @@ $tasks = $pdo-&gt;query("SELECT * FROM tasks")-&gt;fetchAll(PDO::FETCH_ASSOC);
 - They delete suspicious characters
 = Like a form letter with blanks: whatever goes in the blank, the sentence can't change.
 
-? Which placeholder does PHP Data Objects (PDO) use in Lab 5's prepared statements?
+? Which placeholder do the lesson's PHP Data Objects (PDO) prepared statements use?
 + `?`
 - `#`
 - `$`
@@ -2159,20 +1941,6 @@ $tasks = $pdo-&gt;query("SELECT * FROM tasks")-&gt;fetchAll(PDO::FETCH_ASSOC);
 - Deletes task_db
 - Creates a table named task_db
 = CREATE DATABASE makes it; USE selects it; CREATE TABLE then adds tables to it.
-
-? What must Lab 5's repository include that Lab 4's didn't?
-+ The .sql file
-- A zip of the Laragon folder
-- The PDF handout
-- The Docs file template
-= A missing SQL file or repository counts as not following the submission criteria (−2%).
-
-? Which category is worth the most points in Lab 5's rubric?
-+ SQL CRUD logic (30)
-- PDO database connection (25)
-- Security & prepared statements (25)
-- HTML/CSS layout (10)
-= 25 connection + 30 CRUD + 25 security + 10 HTML/CSS + 10 JavaScript = 100.
 
 ## sdlc
 ? A project ships late and over budget, and customers are only mildly satisfied. What does the lecture call that outcome?
@@ -2270,7 +2038,7 @@ $tasks = $pdo-&gt;query("SELECT * FROM tasks")-&gt;fetchAll(PDO::FETCH_ASSOC);
 = Code is reviewed and unit-tested before it reaches QA.
 
 ## git
-? What does Laragon (or XAMPP) do for you in Lab 1?
+? What does Laragon (or XAMPP) do for you?
 + Turns your laptop into a mini hosting server, so you can test sites before they go online
 - Hosts your repository in the cloud so teammates can download it
 - Predicts and suggests code as you type
@@ -2368,14 +2136,7 @@ $tasks = $pdo-&gt;query("SELECT * FROM tasks")-&gt;fetchAll(PDO::FETCH_ASSOC);
 - `git remote remove feature/login-page`
 = `git branch -d` deletes only your local copy. Deleting a merged branch is safe: the pull request keeps its history.
 
-? In the Lab 1 activity, how should each member name their branch?
-+ `feature/lastname-firstname`, like `feature/delacruz-johnmichael`
-- `dev-firstname`
-- `main/lastname`
-- `lastname-firstname-branch`
-= Each member makes a branch with that pattern, pushes it, and merges it through a pull request.
-
-? Lab 1 asks you to delete at least one branch. What happens to its work?
+? You delete a feature branch after it's merged into dev. What happens to its work?
 + Its history stays in the pull request logs
 - Every commit on it is lost
 - It's removed from main as well
@@ -2444,7 +2205,7 @@ $tasks = $pdo-&gt;query("SELECT * FROM tasks")-&gt;fetchAll(PDO::FETCH_ASSOC);
 - Using only `<div>` tags for layout
 - Writing every tag in capital letters
 - Adding a comment to every section
-= Semantic tags make the structure clear to people, browsers and screen readers. Lab 2 requires them.
+= Semantic tags make the structure clear to people, browsers and screen readers.
 
 ? Why shouldn't you put private information in a HyperText Markup Language (HTML) comment?
 + Anyone can read it with Inspect, even though it doesn't show on the page
@@ -2488,13 +2249,6 @@ $tasks = $pdo-&gt;query("SELECT * FROM tasks")-&gt;fetchAll(PDO::FETCH_ASSOC);
 - The second element with the class card
 = A space means "inside": a nested, or descendant, selector.
 
-? Which selector matches every element on the page?
-+ `*`
-- `.all`
-- `#all`
-- `body`
-= The universal selector, often used for resets like `* { box-sizing: border-box; }`. Lab 2 requires one.
-
 ? Where does the handout define Cascading Style Sheets (CSS) variables, and how are they used?
 + In `:root`, then read with `var(--name)`
 - In `<head>`, then read with `$name`
@@ -2507,7 +2261,7 @@ $tasks = $pdo-&gt;query("SELECT * FROM tasks")-&gt;fetchAll(PDO::FETCH_ASSOC);
 - When arranging rows and columns together, like a gallery
 - Only for images
 - Never, because Grid replaced Flexbox
-= Flexbox works in one direction; Grid handles rows and columns together. Lab 2 wants Flexbox for the nav and Grid for the features or gallery.
+= Flexbox works in one direction; Grid handles rows and columns together.
 
 ? What does `grid-template-columns: repeat(3, 1fr);` create?
 + Three equal-width columns
@@ -2551,26 +2305,19 @@ $tasks = $pdo-&gt;query("SELECT * FROM tasks")-&gt;fetchAll(PDO::FETCH_ASSOC);
 - `<css href="style.css">` inside `<title>`
 = The link tag goes in the head, so the styles load before the page shows.
 
-? Which counts does Lab 2's HyperText Markup Language (HTML) need, at minimum?
-+ 3 headers, 3 paragraphs, 1 list and 3 images with alt
-- 1 header, 1 paragraph and 1 image
-- 5 headers, 5 paragraphs, 2 lists and 5 images
-- 3 pages, each with a nav bar
-= Plus a title, the standard html/head/body structure, and semantic tags.
-
-? How should the Lab 2 Figma design be shared for grading?
+? How does the lesson share a Figma design publicly?
 + Share, then "Anyone with the link" with "Can view"
 - Export it as a PDF and email it
-- Invite only the group leader
+- Download it and upload it to GitHub
 - Set it to "Can edit" for everyone
-= The Figma link goes in the docs file, next to the repository link.
+= In the Share popup, set who has access to anyone with the link, with "Can view", so people can see the design but not change it.
 
-? Which two media queries does Lab 2 require?
+? Which two media queries does the lesson use for phones and tablets?
 + `max-width: 600px` for phones and `max-width: 1024px` for tablets
 - `min-width: 320px` and `min-width: 1920px`
 - `max-width: 480px` and `max-width: 768px`
 - Only `max-width: 1024px`
-= Layout and responsiveness are worth 20 of the 100 points.
+= `max-width` means that width or narrower, so each rule switches on as the screen shrinks.
 
 ## js
 ? HyperText Markup Language (HTML) defines the content and Cascading Style Sheets (CSS) the layout. What does JavaScript do?
@@ -2599,7 +2346,7 @@ $tasks = $pdo-&gt;query("SELECT * FROM tasks")-&gt;fetchAll(PDO::FETCH_ASSOC);
 - `<link rel="script" href="script.js">`
 - `<script href="script.js"><\/script>`
 - `<js src="script.js"></js>`
-= External files use src. Lab 3 allows only external scripts.
+= External files use src: the JavaScript lives in its own .js file.
 
 ? What does `alert("Hello")` do?
 + Shows a popup message
@@ -2689,27 +2436,6 @@ $tasks = $pdo-&gt;query("SELECT * FROM tasks")-&gt;fetchAll(PDO::FETCH_ASSOC);
 - `onmouseover`
 - `onhover`
 = The handout's example swaps the menu items and the background when the dropdown changes.
-
-? Which is a Lab 3 JavaScript requirement?
-+ At least 4 different event types and at least 4 functions that use DOM selection
-- At least 1 event and 1 function
-- An inline `<script>` block on every page
-- jQuery for every DOM change
-= All the JavaScript goes in the external script.js, and every function must make a visible change.
-
-? For Lab 3's interactivity score, an onclick event should change at least how many properties?
-+ Two, like `.innerHTML` and `.style`
-- One
-- Four
-- None; the event only needs to run
-= Interactivity and event logic are worth 25 of the 100 points.
-
-? Which Lab 3 rubric categories are worth the most?
-+ JavaScript DOM & integration, and interactivity & event logic: 25 points each
-- HTML structure & CSS styling: 40 points
-- Design & creativity: 30 points
-- Functionality & code quality: 35 points
-= The rest: HTML & CSS 20, functionality & code quality 15, design & creativity 15.
 
 </script>
 
@@ -2853,7 +2579,7 @@ Structured Query Language (SQL) injection :: User input changes the logic of you
 Prepared statement :: `prepare()` sends the template with `?` placeholders; `execute([...])` fills them with values treated only as data.
 `$pdo->query()` :: Runs SQL directly. Fine only when no user input goes into the query.
 `isset($_POST['add'])` :: Checks whether the button named "add" was the one pressed.
-`IF(status='pending', 'completed', 'pending')` :: The MySQL function Lab 5 uses to toggle a task's status in one statement.
+`IF(status='pending', 'completed', 'pending')` :: The MySQL function the lesson uses to toggle a task's status in one statement.
 
 ## sdlc
 Project outcomes :: Successful: on time, on budget, satisfied customers. Challenged: late, over budget, mediocre. Failed: cancelled, or delivered but never used.
@@ -2888,7 +2614,6 @@ dev branch :: Where features are merged and tested together.
 Feature branch :: A temporary branch for one task, like `feature/login-page`. Merged into dev through a pull request, then usually deleted.
 Pull request (PR) :: Asks to merge your branch into dev; teammates review and approve it first.
 Deleting a branch :: `git branch -d name` on your laptop, `git push origin --delete name` on GitHub. The pull request keeps its history.
-Lab 1 branch name :: `feature/lastname-firstname`, like `feature/delacruz-johnmichael`.
 ## html
 HTML :: HyperText Markup Language, the skeleton: what's on the page (structure and content).
 CSS :: Cascading Style Sheets, the clothing: how elements look and where they sit.
@@ -2904,18 +2629,17 @@ Class selector :: `.name`. Reusable on many elements.
 ID selector :: `#name`. One unique element per page.
 Grouped selector :: Commas: `h1, h2, p { }` gives them all the same style.
 Nested (descendant) selector :: A space: `.card h2` selects every h2 inside .card.
-Universal selector :: `*` matches every element. Lab 2 requires one.
 Cascading Style Sheets (CSS) variables :: Defined in `:root`, like `--primary: #ff4655;`, and used with `var(--primary)`.
 Flexbox :: One direction, a row or a column, like a nav bar. `display: flex`.
 Grid :: Rows and columns together, like a gallery. `grid-template-columns: repeat(3, 1fr)`.
 `1fr` :: One fraction (share) of the free space in a grid.
 Pseudo-class :: Styles an element based on what the user does, like `:hover` or `:focus`.
 Media query :: CSS that applies only under a condition: `@media (max-width: 600px) { }` for phones.
-Lab 2 media queries :: `max-width: 600px` for phones and `max-width: 1024px` for tablets.
+Phone and tablet media queries :: `max-width: 600px` for phones and `max-width: 1024px` for tablets.
 ## js
 JavaScript :: Programs a page's behavior. Lightweight, interpreted, cross-platform.
 Script placement :: Right before `</body>`, so the content loads and renders first.
-External script :: `<script src="script.js"><\/script>`. Lab 3 allows only external JavaScript.
+External script :: `<script src="script.js"><\/script>`: the JavaScript lives in its own file, better for bigger projects.
 `alert()` :: Shows a popup message. Used to test that script.js is linked.
 DOM :: Document Object Model: how JavaScript sees and changes the page.
 `document` :: The entire web page.
@@ -2929,7 +2653,6 @@ Event vs function :: Event: the trigger, like a click. Function: the instruction
 `const` :: Creates a constant: a labelled box that can't be reassigned.
 `onmouseover` / `onmouseout` :: The cursor enters / leaves an element.
 `onchange` :: An element's value changed, like a dropdown's selection.
-Lab 3 JavaScript minimum :: 4 different event types and 4 functions using DOM selection, all in the external script.js.
 </script>
 
 <script>
@@ -2961,7 +2684,7 @@ const TOP = {sdlc: 'SDLC & requirements', backend: 'Backend basics', design: 'Sy
 const SUB = {web: ['sdlc', 'backend', 'design', 'vv', 'deploy', 'git', 'html', 'js', 'php', 'sql']};
 const SOF = {};
 for (const s in SUB) for (const t of SUB[s]) SOF[t] = s;
-const VIEWS = ['quiz', 'cards', 'notes', 'labs'];
+const VIEWS = ['quiz', 'cards', 'notes'];
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 const Q = [], F = [];
@@ -2992,7 +2715,7 @@ for (const q of Q) QI[q.id] = q;
 for (const c of F) FI[c.id] = c;
 
 const KEY = 'wdr-v1';
-const P = {hist: {}, known: {}, labs: {}, topic: 'all', size: 20, subj: 'web'};
+const P = {hist: {}, known: {}, topic: 'all', size: 20, subj: 'web'};
 try { const s = JSON.parse(localStorage.getItem(KEY) || 'null'); if (s && typeof s === 'object') Object.assign(P, s); } catch (e) {}
 if (!SUB[P.subj]) P.subj = 'web';
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(P)); } catch (e) {} };
@@ -3022,7 +2745,6 @@ function subjUI() {
   $('#nf').textContent = F.filter(inS).length;
   $('#nt').textContent = SUB[S.subj].length;
   for (const el of $$('[data-subj]')) el.hidden = el.dataset.subj !== S.subj;
-  $('#t-labs').hidden = S.subj !== 'web';
 }
 
 function setSubj(s) {
@@ -3158,13 +2880,13 @@ function undo() {
 
 function view() {
   const h = location.hash.slice(1);
-  return VIEWS.includes(h) ? h : h.startsWith('n-') ? 'notes' : h.startsWith('l-') ? 'labs' : 'quiz';
+  return VIEWS.includes(h) ? h : h.startsWith('n-') ? 'notes' : 'quiz';
 }
 function route() {
   const v = view(), h = location.hash.slice(1);
   const el = h && !VIEWS.includes(h) ? document.getElementById(h) : null;
   const own = el && el.closest('[data-subj]');
-  setSubj(own ? own.dataset.subj : v === 'labs' ? 'web' : S.subj);
+  setSubj(own ? own.dataset.subj : S.subj);
   for (const x of VIEWS) {
     $('#v-' + x).hidden = x !== v;
     $('#t-' + x).setAttribute('aria-current', x === v ? 'page' : 'false');
@@ -3203,10 +2925,6 @@ $('#again').addEventListener('click', again);
 $('#got').addEventListener('click', got);
 $('#undo').addEventListener('click', undo);
 $('#fcreset').addEventListener('click', () => { for (const c of F.filter(inT)) delete P.known[c.id]; save(); newDeck(); });
-for (const cb of $$('.check input[type=checkbox]')) {
-  cb.checked = !!P.labs[cb.id];
-  cb.addEventListener('change', () => { P.labs[cb.id] = cb.checked ? 1 : 0; save(); });
-}
 document.addEventListener('click', e => {
   const t = e.target.closest('[data-t]');
   if (t) { setTopic(t.dataset.t); return; }
@@ -3214,8 +2932,7 @@ document.addEventListener('click', e => {
   if (sb) {
     if (setSubj(sb.dataset.s)) {
       const v = view(), h = location.hash.slice(1);
-      if (v === 'labs') location.hash = 'quiz';
-      else if (v === 'notes' && h !== 'notes') location.hash = 'notes';
+      if (v === 'notes' && h !== 'notes') location.hash = 'notes';
     }
     return;
   }

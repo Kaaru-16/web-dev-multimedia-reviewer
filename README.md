@@ -1,9 +1,9 @@
 # Web Dev reviewer
 
-A study reviewer for COMP016 Web Development. It has a practice quiz that explains every answer, flashcards, highlighted notes with every acronym spelled out, and lab checklists with grading rubrics.
+A study reviewer for COMP016 Web Development. It has a practice quiz that explains every answer, flashcards, and highlighted notes with every acronym spelled out.
 
 **Open it:** https://kaaru-16.github.io/webdev-reviewer/
 
-It works on phones and computers. Quiz history, known flashcards and lab ticks are saved in your own browser only.
+It works on phones and computers. Quiz history and known flashcards are saved in your own browser only.
 
 The whole reviewer is one file, `index.html`, with no build step.
