@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Web Dev &amp; Multimedia reviewer</title>
-<meta name="claude:search" content="An interactive reviewer for two courses, web development and multimedia: a practice quiz that explains every answer, flashcards, highlighted study notes with every acronym spelled out and an A to Z acronym list, and lab checklists with grading rubrics. Web development covers the SDLC, requirements engineering, system design, verification and validation, deployment and maintenance, Git and local servers, HTML and CSS, JavaScript and the DOM, PHP forms and sessions, and SQL with PDO. Multimedia covers typography: letter anatomy and spacing, typefaces and fonts, measurement units, and typographic standards. A sky-blue header band over white study cards with yellow highlighter marks, like a quiz app or an Anki-style flashcard deck.">
+<title>Web Dev reviewer</title>
+<meta name="claude:search" content="An interactive web development reviewer: a practice quiz that explains every answer, flashcards, highlighted study notes with every acronym spelled out and an A to Z acronym list, and lab checklists with grading rubrics. It covers the SDLC, requirements engineering, system design, verification and validation, deployment and maintenance, Git and local servers, HTML and CSS, JavaScript and the DOM, PHP forms and sessions, and SQL with PDO. A sky-blue header band over white study cards with yellow highlighter marks, like a quiz app or an Anki-style flashcard deck.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600&display=swap">
@@ -164,9 +164,6 @@ footer.top{padding-block:28px}
 footer p{margin:0;max-width:80ch;font-size:15px}
 mark{background:var(--hl);color:inherit;border-radius:4px;padding:0 3px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .legend{margin:6px 0 0;font-size:14px;color:var(--mut)}
-.subj{display:flex;flex-wrap:wrap;gap:4px;width:fit-content;max-width:100%;margin-top:20px;padding:4px;border-radius:16px;background:color-mix(in srgb,var(--bg) 30%,transparent)}
-.subj button{min-height:44px;padding:8px 18px;border:0;border-radius:12px;background:none;font-weight:600}
-.subj button[aria-pressed=true]{background:var(--bg);color:var(--ink)}
 .chipline{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
 .chipline span{background:var(--soft);border-radius:999px;padding:4px 12px;font-size:15px}
 .mem{background:var(--soft);border-radius:12px;padding:12px 14px;max-width:72ch}
@@ -216,9 +213,8 @@ mark{background:var(--hl);color:inherit;border-radius:4px;padding:0 3px;-webkit-
 <body>
 <header class="top">
  <div class="wrap">
-  <h1>Web Dev &amp; Multimedia reviewer</h1>
-  <p class="lede">Practice questions that explain every answer, flashcards, highlighted notes and lab checklists, built from your reviewers and lab handouts. Pick a subject:</p>
-  <div class="subj" role="group" aria-label="Subject"><button type="button" data-s="web" aria-pressed="true">Web Development</button><button type="button" data-s="mm" aria-pressed="false">Multimedia</button></div>
+  <h1>Web Dev reviewer</h1>
+  <p class="lede">Practice questions that explain every answer, flashcards, highlighted notes and lab checklists, built from your reviewers and lab handouts.</p>
   <div class="figs"><p><b id="nq">0</b>practice questions</p><p><b id="nf">0</b>flashcards</p><p><b id="nt">10</b>topics</p></div>
  </div>
 </header>
@@ -906,7 +902,6 @@ $tasks = $pdo-&gt;query("SELECT * FROM tasks")-&gt;fetchAll(PDO::FETCH_ASSOC);
     <div><dt>IIS</dt><dd>Internet Information Services</dd></div>
     <div><dt>INVEST</dt><dd>Independent, Negotiable, Valuable, Estimable, Small, Testable</dd></div>
     <div><dt>IP</dt><dd>Internet Protocol</dd></div>
-    <div><dt>ISO</dt><dd>International Organization for Standardization</dd></div>
     <div><dt>JS</dt><dd>JavaScript</dd></div>
     <div><dt>JSON</dt><dd>JavaScript Object Notation</dd></div>
     <div><dt>LAMP</dt><dd>Linux, Apache, MySQL, PHP</dd></div>
@@ -945,140 +940,6 @@ $tasks = $pdo-&gt;query("SELECT * FROM tasks")-&gt;fetchAll(PDO::FETCH_ASSOC);
   </article>
   </div>
 
-  <div data-subj="mm" hidden>
-  <nav class="secnav scroll" aria-label="Multimedia note sections"><a href="#n-tbasic">Typography basics</a><a href="#n-tanat">Anatomy &amp; spacing</a><a href="#n-tface">Typefaces &amp; fonts</a><a href="#n-tmeas">Measurement units</a><a href="#n-tstd">Typographic standards</a></nav>
-  <p class="legend"><mark>Highlighted</mark> text marks the facts most likely to come up on a quiz or exam.</p>
-
-  <article class="note" id="n-tbasic">
-   <h2>Typography (Lesson 4): arranging text so it's readable, understandable and appealing</h2>
-   <p><b>Typography</b> is <mark>the art and technique of arranging and presenting text</mark> so written information is readable, understandable and visually appealing. It means choosing and arranging:</p>
-   <p class="chipline"><span>Typefaces &amp; fonts</span><span>Font sizes</span><span>Font weights</span><span>Line spacing</span><span>Letter spacing</span><span>Alignment</span><span>Text hierarchy</span><span>Text positioning</span></p>
-   <h3>Six reasons typography matters</h3>
-   <div class="grid">
-    <div class="box"><h4>Communication</h4><p>Delivers information through written content.</p></div>
-    <div class="box"><h4>Readability</h4><p>Makes information easier to read and understand.</p></div>
-    <div class="box"><h4>Visual hierarchy</h4><p><mark>Shows which information is most important.</mark></p></div>
-    <div class="box"><h4>Brand identity</h4><p>Gives an organization <mark>a recognizable visual style</mark>.</p></div>
-    <div class="box"><h4>Emotional impact</h4><p>Different typefaces carry <mark>different moods and personalities</mark>.</p></div>
-    <div class="box"><h4>Aesthetic appeal</h4><p>Adds to the design's overall look.</p></div>
-   </div>
-  </article>
-
-  <article class="note" id="n-tanat">
-   <h2>Anatomy &amp; spacing: the named parts of letters, and the space around them</h2>
-   <p>The <b>anatomy of typography</b> names the parts and structure of letters. Like the parts of a body, knowing them helps you <mark>tell typefaces apart and pick the right one</mark>.</p>
-   <figure class="anat">
-    <svg id="anat" viewBox="0 30 380 110" role="img" aria-labelledby="anat-t"><title id="anat-t">The word Duplex on its guide lines: ascender line, cap height, x-height, baseline and descender line.</title><g id="anat-l"></g><text id="anat-w" x="6" y="104">Duplex</text></svg>
-    <figcaption>In "Duplex", the D reaches the cap height, the l rises above the x-height (an ascender), the p drops below the baseline (a descender), and u, e and x fill the space between the baseline and the x-height.</figcaption>
-   </figure>
-   <h3>Lines and heights</h3>
-   <div class="grid">
-    <div class="box"><h4>Baseline</h4><p><mark>The imaginary line most letters sit on.</mark> Lowercase a, b and c rest on it.</p></div>
-    <div class="box"><h4>Cap height</h4><p>From the baseline to <mark>the top of a flat capital letter</mark>: H, E, T.</p></div>
-    <div class="box"><h4>x-height</h4><p>The height of <mark>the main body of lowercase letters</mark>, measured with a lowercase x. It decides how big lowercase text looks.</p></div>
-    <div class="box"><h4>Ascender</h4><p>The part of a lowercase letter <mark>above the x-height</mark>: b, d, h, k, l.</p></div>
-    <div class="box"><h4>Descender</h4><p>The part of a lowercase letter <mark>below the baseline</mark>: g, j, p, q, y.</p></div>
-   </div>
-   <h3>Parts of the letters</h3>
-   <div class="grid">
-    <div class="box"><h4>Stem</h4><p><mark>The main vertical or diagonal stroke</mark>, like the uprights of H and I.</p></div>
-    <div class="box"><h4>Bowl</h4><p>The <mark>rounded stroke</mark> that encloses or partly encloses a space: b, d, o, p.</p></div>
-    <div class="box"><h4>Counter</h4><p>The <mark>enclosed or partly enclosed space</mark> inside a letter: a, e, o, p.</p></div>
-    <div class="box"><h4>Crossbar</h4><p>A <mark>horizontal stroke</mark> across or between parts of a letter: A, H, e.</p></div>
-    <div class="box"><h4>Serif</h4><p>A <mark>small decorative stroke</mark> at the end of a letter's main strokes.</p></div>
-   </div>
-   <p><b>Bowl vs counter:</b> the bowl is the curved stroke; the counter is the space it encloses.</p>
-   <h3>Spacing and other terms</h3>
-   <div class="grid">
-    <div class="box"><h4>Kerning</h4><p class="spec ba"><span class="k0">AV</span><i>→</i><span class="k1">AV</span></p><p>Adjusts the space between <mark>a specific pair of letters</mark>. A and V leave an uneven gap until they're kerned.</p></div>
-    <div class="box"><h4>Tracking</h4><p class="spec ba"><span>NORMAL</span><i>→</i><span class="tr">NORMAL</span></p><p>Adjusts spacing <mark>across a whole range of letters</mark>.</p></div>
-    <div class="box"><h4>Leading</h4><p class="spec lead"><span class="l0">Too little leading makes lines look crowded.</span><span class="l1">Enough leading lets lines breathe.</span></p><p>The <mark>vertical space between lines</mark> of text. In Cascading Style Sheets (CSS), line-height sets it.</p></div>
-    <div class="box"><h4>Ligature</h4><p class="spec ba"><span class="lg0">fi fl</span><i>→</i><span>&#xFB01; &#xFB02;</span></p><p>Two or more letters <mark>joined into one character</mark>.</p></div>
-    <div class="box"><h4>Glyph</h4><p class="spec"><span class="g1">a</span><span class="g2">a</span><span class="g3">a</span></p><p>A <mark>specific visual form of a character</mark>: the same letter a, three glyphs.</p></div>
-   </div>
-   <p class="mem">Remember: <mark>kerning = specific letter pairs; tracking = overall letter spacing; leading = line spacing</mark>.</p>
-  </article>
-
-  <article class="note" id="n-tface">
-   <h2>Typefaces &amp; fonts: the typeface is the family, a font is one member</h2>
-   <div class="pair">
-    <div><h4>Typeface</h4><p><mark>The overall design: a family of characters</mark> that share one style. Arial, Times New Roman, Helvetica, Georgia.</p></div>
-    <div><h4>Font</h4><p><mark>One implementation or style within a typeface</mark>, with a set weight, size and style. Typeface: Arial. Font style: Arial Bold. Font size: 24 pt.</p></div>
-   </div>
-   <p>Design software often uses the two words loosely, but the difference is useful to know, and a classic quiz question.</p>
-   <h3>Five major categories</h3>
-   <div class="faces">
-    <div class="face"><p class="fs f-serif">Playfair Display</p><h4>Serif</h4><p><mark>Small decorative strokes at the ends of letters.</mark> Traditional, formal, classic, elegant.</p><p class="ex"><b>Examples:</b> Times New Roman, Georgia, Garamond, Baskerville, Playfair Display. <b>Used for:</b> books, newspapers, academic publications, formal invitations.</p></div>
-    <div class="face"><p class="fs f-sans">Montserrat</p><h4>Sans serif</h4><p><mark>"Sans" means without: no end strokes.</mark> Clean, modern, simple, minimalist.</p><p class="ex"><b>Examples:</b> Arial, Helvetica, Roboto, Montserrat, Open Sans, Poppins. <b>Used for:</b> <mark>websites, mobile apps, user interfaces</mark>, digital ads, corporate presentations.</p></div>
-    <div class="face"><p class="fs f-script">Great Vibes</p><h4>Script</h4><p><mark>Imitates handwriting or calligraphy.</mark> Decorative, personal, expressive, artistic.</p><p class="ex"><b>Examples:</b> Pacifico, Great Vibes, Dancing Script, Allura. <b>Used for:</b> wedding invitations, greeting cards, event titles, decorative headings, branding.</p></div>
-    <div class="face"><p class="fs f-display">Bebas Neue</p><h4>Display or decorative</h4><p><mark>Built to grab attention</mark> and make a strong impression. Often highly stylized.</p><p class="ex"><b>Examples:</b> Bebas Neue, Anton, Impact, Abril Fatface, Bangers. <b>Used for:</b> posters, movie titles, ads, event banners, headlines.</p></div>
-    <div class="face"><p class="fs f-mono">Source Code Pro</p><h4>Monospaced</h4><p><mark>Every character gets the same width.</mark> Consistent spacing, a technical look.</p><p class="ex"><b>Examples:</b> Courier New, Consolas, Roboto Mono, Source Code Pro. <b>Used for:</b> code, terminals, technical documentation.</p></div>
-   </div>
-   <p class="mut small">Each sample is set in one of the lesson's example typefaces. If one can't load, a similar font from your device stands in.</p>
-   <h3>How to choose</h3>
-   <ol class="mix">
-    <li>Is the design formal or informal?</li>
-    <li>Who is the target audience?</li>
-    <li>Is the text for a screen or for print?</li>
-    <li>Is it readable at the intended size?</li>
-    <li>Does it match the client's brand identity?</li>
-    <li>Does it complement the other typefaces used?</li>
-   </ol>
-   <p class="mem">Practical rule: <mark>one typeface for body text and a complementary one for headings</mark>. Too many unrelated typefaces make a design look inconsistent and confusing.</p>
-  </article>
-
-  <article class="note" id="n-tmeas">
-   <h2>Measurement units: points for print, pixels for screens, em and rem to scale</h2>
-   <div class="grid">
-    <div class="box"><h4>Point (pt)</h4><p>The traditional unit for font size. <mark>1 pt = 1/72 inch.</mark></p></div>
-    <div class="box"><h4>Pica (pc)</h4><p>For print layout and publishing. <mark>1 pica = 12 points = 1/6 inch.</mark></p></div>
-    <div class="box"><h4>Pixel (px)</h4><p>A <mark>digital picture element</mark>. Text sizes for websites, mobile apps, digital graphics and user interfaces.</p></div>
-    <div class="box"><h4>em</h4><p><mark>Relative to the current font size.</mark> At 16 px, 1em = 16 px; at 20 px, 1em = 20 px. It scales with the text, which helps in responsive design.</p></div>
-    <div class="box"><h4>rem</h4><p><mark>Relative to the root element's font size.</mark> With a 16 px root: 0.5rem = 8 px, 1rem = 16 px, 1.5rem = 24 px, 2rem = 32 px.</p></div>
-   </div>
-   <p class="mem"><mark>1 inch = 6 picas = 72 points.</mark></p>
-   <div class="rem" aria-hidden="true"><span style="font-size:8px">Aa<small>0.5rem = 8px</small></span><span style="font-size:16px">Aa<small>1rem = 16px</small></span><span style="font-size:24px">Aa<small>1.5rem = 24px</small></span><span style="font-size:32px">Aa<small>2rem = 32px</small></span></div>
-   <p>The em font size an element gets comes from its parent, so <mark>em inside em multiplies</mark>: a 1.5em heading inside a 20 px box is 30 px. rem always looks at the root, so it stays predictable.</p>
-   <h3>Common font sizes</h3>
-   <table class="tbl">
-    <tr><th>Size</th><th>Typical use</th></tr>
-    <tr><td>8–10 pt</td><td>Fine print and footnotes</td></tr>
-    <tr><td><mark>11–12 pt</mark></td><td><mark>Printed body text</mark></td></tr>
-    <tr><td>14–16 pt</td><td>Larger body text or subheadings</td></tr>
-    <tr><td>18–24 pt</td><td>Headings</td></tr>
-    <tr><td>30–48 pt</td><td>Major titles</td></tr>
-    <tr><td>60 pt and up</td><td>Large display text</td></tr>
-   </table>
-   <p>The lesson's event poster: main heading 48 pt, subtitle 24 pt, event details 14 pt, fine print 9 pt.</p>
-   <h3>Quick comparison</h3>
-   <table class="tbl">
-    <tr><th>Unit</th><th>Mainly for</th></tr>
-    <tr><td>Point (pt)</td><td>Print typography</td></tr>
-    <tr><td>Pica (pc)</td><td>Print layout</td></tr>
-    <tr><td>Pixel (px)</td><td>Digital screens</td></tr>
-    <tr><td>em</td><td>Relative text sizing</td></tr>
-    <tr><td>rem</td><td>Web and responsive design</td></tr>
-   </table>
-  </article>
-
-  <article class="note" id="n-tstd">
-   <h2>Typographic standards: readable, legible, consistent, accessible</h2>
-   <p>Typographic standards are guidelines for readability, consistency, accessibility and visual organization. <mark>There's no single universal standard</mark>: it depends on the medium, audience, purpose and brand guidelines. Some practices are widely accepted, though.</p>
-   <div class="pair">
-    <div><h4>Readability</h4><p><mark>How easily a block of text can be read and understood.</mark> Choose suitable typefaces, keep decorative fonts out of body text, use big enough sizes and enough line spacing, avoid very long lines, and keep enough contrast.</p></div>
-    <div><h4>Legibility</h4><p><mark>How easily individual characters can be told apart.</mark> In some fonts I, l and 1 look almost the same, which causes confusion in technical documents and code.</p><p class="spec"><span class="lgA">Il1</span><i>vs</i><span class="lgB">Il1</span></p></div>
-   </div>
-   <p class="mem">Remember: <mark>legibility = can you tell the letters apart? Readability = can you comfortably read and understand the text?</mark></p>
-   <div class="grid">
-    <div class="box"><h4>Consistency</h4><p>Keep your choices throughout, like Montserrat Bold headings and Open Sans Regular body text everywhere, unless there's a clear reason to change. <mark>It looks professional.</mark></p></div>
-    <div class="box"><h4>Font pairing</h4><p><mark>Combining typefaces that complement each other.</mark></p></div>
-    <div class="box"><h4>Alignment</h4><p>Follow one consistent system. <mark>Four types: left, center, right, justified.</mark></p></div>
-    <div class="box"><h4>Visual hierarchy</h4><p><mark>Arrange text by importance.</mark></p></div>
-    <div class="box"><h4>Line length &amp; spacing</h4><p>Long lines are hard to follow. Body text works well at <mark>about 45–75 characters per line</mark>, with enough space between lines and paragraphs.</p></div>
-    <div class="box"><h4>Accessibility</h4><p>Large enough text, strong contrast, <mark>never color alone</mark> to carry meaning, no long all-caps paragraphs, clear familiar typefaces, and <mark>let users enlarge text</mark>.</p></div>
-   </div>
-  </article>
-  </div>
  </div>
 </section>
 
@@ -1281,7 +1142,7 @@ $tasks = $pdo-&gt;query("SELECT * FROM tasks")-&gt;fetchAll(PDO::FETCH_ASSOC);
 </section>
 </main>
 
-<footer class="top"><div class="wrap"><p>Sources: your two Web Development reviewers, the COMP016 Lab Activity 1 to 5 handouts, and your Multimedia reviewer (Lesson 4: Typography). The lecture video on construction, verification and validation (V&amp;V), deployment and maintenance had no transcript, so those topics follow your reviewers.</p></div></footer>
+<footer class="top"><div class="wrap"><p>Sources: your two Web Development reviewers and the COMP016 Lab Activity 1 to 5 handouts. The lecture video on construction, verification and validation (V&amp;V), deployment and maintenance had no transcript, so those topics follow your reviewers.</p></div></footer>
 
 <script type="text/plain" id="qbank">
 ## sdlc
@@ -2850,381 +2711,6 @@ $tasks = $pdo-&gt;query("SELECT * FROM tasks")-&gt;fetchAll(PDO::FETCH_ASSOC);
 - Functionality & code quality: 35 points
 = The rest: HTML & CSS 20, functionality & code quality 15, design & creativity 15.
 
-## tbasic
-? What is typography?
-+ The art and technique of arranging and presenting text so it's readable, understandable and appealing
-- The study of how images are compressed
-- Choosing the colors for a design
-- Writing the text content for a website
-= It covers typefaces, sizes, weights, spacing, alignment, hierarchy and positioning.
-
-? Which of these is NOT part of typography?
-+ Compressing image files
-- Choosing font weights
-- Setting line and letter spacing
-- Building a text hierarchy
-= Typography is about text: typefaces, sizes, weights, line spacing, letter spacing, alignment, hierarchy and positioning.
-
-? Which purpose of typography shows readers what matters most?
-+ Visual hierarchy
-- Aesthetic appeal
-- Brand identity
-- Emotional impact
-= Size, weight and position rank the information.
-
-? A coffee chain uses the same distinctive typeface on every cup, sign and ad. Which purpose is that?
-+ Brand identity
-- Readability
-- Visual hierarchy
-- Communication
-= Typography gives an organization a recognizable visual style.
-
-? Which purpose of typography is about the mood a typeface creates?
-+ Emotional impact
-- Readability
-- Communication
-- Visual hierarchy
-= Different typefaces carry different moods and personalities: playful, formal, serious.
-
-? How many purposes of typography does the lesson list?
-+ Six
-- Three
-- Four
-- Eight
-= Communication, readability, visual hierarchy, brand identity, emotional impact and aesthetic appeal.
-
-## tanat
-? What is the baseline?
-+ The imaginary line most letters sit on
-- The top of a flat capital letter
-- The height of lowercase letters
-- The space between lines of text
-= Lowercase a, b and c rest on it, and descenders drop below it.
-
-? What does cap height measure?
-+ From the baseline to the top of a flat capital letter, like H, E or T
-- The height of a lowercase x
-- The space between two lines
-- How far descenders drop
-= Flat letters are used because round ones like O overshoot the line slightly.
-
-? What does x-height measure?
-+ The height of the main body of lowercase letters
-- The height of capital letters
-- The width of the letter x
-- The space between letters
-= It's measured with a lowercase x, and it decides how big lowercase text looks.
-
-? Which letters have ascenders?
-+ b, d, h, k, l
-- g, j, p, q, y
-- a, c, e, o, s
-- H, E, T
-= An ascender is the part of a lowercase letter that rises above the x-height.
-
-? Which letters have descenders?
-+ g, j, p, q, y
-- b, d, h, k, l
-- a, e, o, s
-- A, H, T
-= A descender is the part of a lowercase letter that drops below the baseline.
-
-? What is a letter's stem?
-+ Its main vertical or diagonal stroke, like the uprights of H and I
-- A small decorative stroke at the end of a letter
-- The enclosed space inside a letter
-- A horizontal stroke across a letter
-= The end stroke is a serif, the space is a counter, and the horizontal stroke is a crossbar.
-
-? What is a bowl?
-+ A rounded stroke that encloses, or partly encloses, a space, as in b, d, o, p
-- The empty space inside a letter
-- The horizontal stroke in A and H
-- The part of a letter below the baseline
-= The bowl is the curved stroke itself; the space it encloses is the counter.
-
-? What is a counter?
-+ The enclosed or partly enclosed space inside a letter, as in a, e, o, p
-- The rounded stroke around a space
-- The number of letters in a word
-- The main vertical stroke of a letter
-= Bowl is the curve; counter is the space inside it.
-
-? Which part do A, H and e share?
-+ A crossbar
-- A descender
-- A bowl
-- An ascender
-= A crossbar is a horizontal stroke across or between parts of a letter.
-
-? What is a serif?
-+ A small decorative stroke at the end of a letter's main strokes
-- A letter's main vertical stroke
-- The space inside a letter
-- Two letters joined into one
-= Typefaces with serifs are serif typefaces; those without are sans serif.
-
-? A and V leave an awkward gap. What adjusts the space between that one pair?
-+ Kerning
-- Tracking
-- Leading
-- A ligature
-= Kerning is for specific letter pairs; tracking changes the spacing across a whole range of letters.
-
-? "NORMAL" becomes "N O R M A L". What was adjusted?
-+ Tracking
-- Kerning
-- Leading
-- x-height
-= Tracking changes spacing evenly across a range of letters, not just one pair.
-
-? What is leading?
-+ The vertical space between lines of text
-- The space between two specific letters
-- The spacing across a range of letters
-- The height of capital letters
-= In CSS, line-height sets it.
-
-? What is a ligature?
-+ Two or more letters joined into one character, like fi
-- A stroke at the end of a letter
-- The space between lines
-- One specific visual form of a character
-= Common ligatures include fi and fl.
-
-? What is a glyph?
-+ A specific visual form of a character
-- A family of related fonts
-- The line letters sit on
-- Two letters joined into one
-= One letter a can be drawn as many glyphs: upright, italic, a monospaced a.
-
-## tface
-? What's the difference between a typeface and a font?
-+ A typeface is the overall design family; a font is one style of it, with a set weight, size and style
-- A font is the family; a typeface is one style of it
-- They mean exactly the same thing
-- A typeface is for print; a font is for screens
-= Arial is a typeface; Arial Bold at 24 pt is a font. Design software often uses the words loosely.
-
-? "Arial Bold" is an example of what?
-+ A font style within the Arial typeface
-- A typeface category
-- A ligature
-- A measurement unit
-= Typeface: Arial. Font style: Arial Bold. Font size: 24 pt.
-
-? Which typeface category has small decorative strokes at the ends of letters?
-+ Serif
-- Sans serif
-- Monospaced
-- Script
-= Sans serif typefaces have no serifs: "sans" means without.
-
-? What does "sans" mean in sans serif?
-+ Without
-- Small
-- Modern
-- Straight
-= Sans serif letters have no serifs.
-
-? Which category is most associated with websites, apps and user interfaces?
-+ Sans serif
-- Script
-- Serif
-- Display
-= Clean and modern: Arial, Helvetica, Roboto, Montserrat, Open Sans, Poppins.
-
-? Which category fits books, newspapers and academic publications?
-+ Serif
-- Script
-- Display
-- Monospaced
-= Traditional and formal: Times New Roman, Georgia, Garamond, Baskerville, Playfair Display.
-
-? Which of these is a serif typeface?
-+ Georgia
-- Helvetica
-- Consolas
-- Bebas Neue
-= Helvetica is sans serif, Consolas is monospaced, and Bebas Neue is display.
-
-? Which category imitates handwriting or calligraphy?
-+ Script
-- Display
-- Serif
-- Monospaced
-= Pacifico, Great Vibes, Dancing Script, Allura: wedding invitations, greeting cards, decorative headings.
-
-? What is display (decorative) type mainly for?
-+ Grabbing attention in posters, movie titles, ads and headlines
-- Long passages of body text
-- Code and terminals
-- Legal fine print
-= Bebas Neue, Anton, Impact, Abril Fatface, Bangers. Too stylized for body text.
-
-? What makes a typeface monospaced?
-+ Every character takes up the same width
-- It has only one weight
-- It has no serifs
-- It uses only capital letters
-= The even spacing suits code, terminals and technical documentation: Courier New, Consolas, Roboto Mono, Source Code Pro.
-
-? Which of these is a monospaced typeface?
-+ Consolas
-- Montserrat
-- Great Vibes
-- Garamond
-= Montserrat is sans serif, Great Vibes is script, and Garamond is serif.
-
-? What's the lesson's practical rule for combining typefaces?
-+ One typeface for body text and a complementary one for headings
-- A different typeface for every section
-- Script typefaces for all body text
-- At least four typefaces on every page
-= Too many unrelated typefaces make a design look inconsistent and confusing.
-
-## tmeas
-? How big is 1 point?
-+ 1/72 of an inch
-- 1/12 of an inch
-- 1/6 of an inch
-- 1 pixel
-= 72 points make an inch. The point is the traditional unit for font size.
-
-? How many points are in a pica?
-+ 12
-- 6
-- 72
-- 16
-= 1 pica = 12 points = 1/6 inch. Picas are mainly for print layout.
-
-? How many picas make an inch?
-+ 6
-- 12
-- 72
-- 16
-= 1 inch = 6 picas = 72 points.
-
-? Which unit is used for websites, mobile apps and user interfaces?
-+ Pixel (px)
-- Pica (pc)
-- Point (pt)
-- Inch (in)
-= Points and picas are print units.
-
-? A paragraph's font size is 20px. How big is 1em inside it?
-+ 20px
-- 16px
-- 10px
-- 1px
-= em is relative to the current font size, so it scales with the text.
-
-? With a 16px root font size, how big is 1.5rem?
-+ 24px
-- 16px
-- 32px
-- 20px
-= rem is relative to the root: 16 × 1.5 = 24. Likewise 0.5rem = 8px and 2rem = 32px.
-
-? What's the difference between em and rem?
-+ em is relative to the current font size; rem is relative to the root element's font size
-- em is for print; rem is for screens
-- rem is relative to the parent; em is relative to the screen width
-- They're identical
-= Because em follows the current size, ems inside ems multiply. rem always looks at the root.
-
-? Which size range does the lesson give for printed body text?
-+ 11–12 pt
-- 8–10 pt
-- 18–24 pt
-- 30–48 pt
-= 8–10 fine print, 14–16 larger body or subheadings, 18–24 headings, 30–48 major titles, 60 and up display.
-
-? In the lesson's event poster, how big is the main heading?
-+ 48 pt
-- 24 pt
-- 14 pt
-- 9 pt
-= Subtitle 24 pt, event details 14 pt, fine print 9 pt.
-
-? Which unit does the lesson pair with web and responsive design?
-+ rem
-- pt
-- pc
-- in
-= pt is for print typography, pc for print layout, px for digital screens, em for relative text sizing.
-
-## tstd
-? Is there one universal typographic standard?
-+ No: it depends on the medium, audience, purpose and brand
-- Yes: the ISO typography standard
-- Yes: always 12 pt Times New Roman
-- Only for websites
-= Some practices are widely accepted, though, like readable sizes and a consistent hierarchy.
-
-? In some fonts, I, l and 1 look almost the same. Which quality is that about?
-+ Legibility
-- Readability
-- Kerning
-- Hierarchy
-= Legibility: can you tell the letters apart? Readability: can you comfortably read and understand the text?
-
-? What does readability describe?
-+ How easily a block of text can be read and understood
-- How easily individual characters can be told apart
-- How many typefaces a design uses
-- How fast a page loads
-= Readability is about the whole text; legibility is about single characters.
-
-? Which choice hurts readability?
-+ Setting body text in a decorative typeface
-- Using enough line spacing
-- Keeping strong contrast with the background
-- Using a suitable font size
-= Save decorative typefaces for headings and short display text.
-
-? Montserrat Bold for every heading and Open Sans Regular for all body text is an example of what?
-+ Consistency
-- Kerning
-- Legibility
-- Tracking
-= Keeping the same choices throughout makes a project look professional.
-
-? Which four alignment types does the lesson list?
-+ Left, center, right and justified
-- Top, middle, bottom and baseline
-- Left, right, up and down
-- Serif, sans serif, script and display
-= Pick one consistent alignment system.
-
-? How long should a line of body text be, per the lesson?
-+ About 45–75 characters
-- About 10–20 characters
-- About 120–150 characters
-- As wide as the screen allows
-= Very long lines make it hard to find the start of the next line.
-
-? Which is an accessibility practice from the lesson?
-+ Don't rely on color alone to carry meaning
-- Write long paragraphs in all caps for emphasis
-- Use low contrast for a softer look
-- Stop users from enlarging text
-= Also: large enough text, strong contrast, clear familiar typefaces, and letting users enlarge text.
-
-? What is font pairing?
-+ Combining typefaces that complement each other
-- Adjusting the space between two letters
-- Joining two letters into one character
-- Using the same font twice
-= Adjusting one pair's spacing is kerning; joining letters is a ligature.
-
-? Arranging text by importance, with bigger and bolder headings, is what?
-+ Visual hierarchy
-- Leading
-- Legibility
-- Tracking
-= Hierarchy guides the reader's eye to what matters first.
 </script>
 
 <script type="text/plain" id="fbank">
@@ -3444,54 +2930,6 @@ Event vs function :: Event: the trigger, like a click. Function: the instruction
 `onmouseover` / `onmouseout` :: The cursor enters / leaves an element.
 `onchange` :: An element's value changed, like a dropdown's selection.
 Lab 3 JavaScript minimum :: 4 different event types and 4 functions using DOM selection, all in the external script.js.
-## tbasic
-Typography :: The art and technique of arranging and presenting text so it's readable, understandable and visually appealing.
-What typography involves :: Typefaces & fonts, sizes, weights, line spacing, letter spacing, alignment, hierarchy, positioning.
-Six purposes of typography :: Communication, readability, visual hierarchy, brand identity, emotional impact, aesthetic appeal.
-Visual hierarchy :: Shows which information matters most, through size, weight and position.
-Brand identity :: Typography that gives an organization a recognizable visual style.
-## tanat
-Baseline :: The imaginary line most letters sit on (a, b, c).
-Cap height :: From the baseline to the top of a flat capital letter (H, E, T).
-x-height :: The height of the main body of lowercase letters, measured with a lowercase x.
-Ascender :: The part of a lowercase letter above the x-height (b, d, h, k, l).
-Descender :: The part of a lowercase letter below the baseline (g, j, p, q, y).
-Stem :: The main vertical or diagonal stroke (H, I).
-Bowl :: The rounded stroke that encloses a space (b, d, o, p).
-Counter :: The enclosed or partly enclosed space inside a letter (a, e, o, p).
-Crossbar :: A horizontal stroke across or between parts of a letter (A, H, e).
-Serif :: A small decorative stroke at the end of a letter's main strokes.
-Kerning :: The space between a specific pair of letters, like A and V.
-Tracking :: Spacing across a whole range of letters: NORMAL → N O R M A L.
-Leading :: The vertical space between lines of text.
-Ligature :: Two or more letters joined into one character, like fi.
-Glyph :: A specific visual form of a character.
-## tface
-Typeface :: The overall design: a family of characters that share one style (Arial).
-Font :: One style of a typeface, with a set weight, size and style (Arial Bold, 24 pt).
-Serif typefaces :: End strokes; traditional, formal. Times New Roman, Georgia, Garamond, Baskerville, Playfair Display. Books, newspapers.
-Sans serif typefaces :: "Sans" = without. Clean, modern. Arial, Helvetica, Roboto, Montserrat, Open Sans, Poppins. Websites, apps, UIs.
-Script typefaces :: Imitate handwriting or calligraphy. Pacifico, Great Vibes, Dancing Script, Allura. Invitations, greeting cards.
-Display / decorative typefaces :: Built to grab attention. Bebas Neue, Anton, Impact, Abril Fatface, Bangers. Posters, movie titles, headlines.
-Monospaced typefaces :: Every character the same width. Courier New, Consolas, Roboto Mono, Source Code Pro. Code, terminals.
-Choosing a typeface :: Formal or informal? Audience? Screen or print? Readable at size? Brand identity? Complements the others?
-Typeface pairing rule :: One typeface for body text, plus a complementary one for headings.
-## tmeas
-Point (pt) :: 1/72 inch. The traditional unit for font size; print typography.
-Pica (pc) :: 12 points = 1/6 inch. Print layout.
-Pixel (px) :: A digital picture element. Websites, apps, digital graphics, UIs.
-em :: Relative to the current font size: at 20px, 1em = 20px.
-rem :: Relative to the root font size: with a 16px root, 1.5rem = 24px.
-1 inch :: 6 picas, or 72 points.
-Common print sizes :: 8–10 pt fine print · 11–12 body · 14–16 larger body · 18–24 headings · 30–48 titles · 60+ display.
-## tstd
-Legibility :: How easily individual characters can be told apart (I, l, 1).
-Readability :: How easily a block of text can be read and understood.
-Typographic consistency :: Keep the same choices throughout, like Montserrat Bold headings and Open Sans body text.
-Font pairing :: Combining typefaces that complement each other.
-Alignment types :: Left, center, right, justified.
-Line length :: About 45–75 characters per line of body text.
-Accessible typography :: Large text, strong contrast, not color alone, no long all-caps, clear typefaces, let users enlarge text.
 </script>
 
 <script>
@@ -3500,7 +2938,7 @@ const $ = s => document.querySelector(s);
 const $$ = s => [...document.querySelectorAll(s)];
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'})[c]);
 const fmt = s => esc(s).replace(/`([^`]+)`/g, '<code>$1</code>');
-const ACR = {"API": "Application Programming Interface", "AWS": "Amazon Web Services", "CMS": "Content management system", "CRUD": "Create, Read, Update, Delete", "CSS": "Cascading Style Sheets", "DOM": "Document Object Model", "FR": "Functional requirement", "Hi-Fi": "High-fidelity", "HLD": "High-Level Design", "HTML": "HyperText Markup Language", "HTTP": "HyperText Transfer Protocol", "HTTPS": "HyperText Transfer Protocol Secure", "IDE": "Integrated Development Environment", "IIS": "Internet Information Services", "INVEST": "Independent, Negotiable, Valuable, Estimable, Small, Testable", "IP": "Internet Protocol", "ISO": "International Organization for Standardization", "JS": "JavaScript", "JSON": "JavaScript Object Notation", "LAMP": "Linux, Apache, MySQL, PHP", "LLD": "Low-Level Design", "Lo-Fi": "Low-fidelity", "MDN": "Mozilla Developer Network", "MERN": "MongoDB, Express, React, Node.js", "MFA": "Multi-factor authentication", "MoSCoW": "Must have, Should have, Could have, Won't have", "MVP": "Minimum Viable Product", "NFR": "Non-functional requirement", "NoSQL": "Not Only SQL", "OS": "Operating system", "OTP": "One-time password", "PDF": "Portable Document Format", "PDO": "PHP Data Objects", "PHP": "Hypertext Preprocessor", "PM": "Project manager", "PR": "Pull request", "QA": "Quality assurance", "RDBMS": "Relational Database Management System", "RE": "Requirements Engineering", "REST": "Representational State Transfer", "RTM": "Requirements Traceability Matrix", "SDLC": "Software Development Life Cycle", "SQL": "Structured Query Language", "SRS": "Software Requirements Specification", "TALL": "Tailwind, Alpine.js, Laravel, Livewire", "UI": "User interface", "URL": "Uniform Resource Locator", "V&V": "Verification and Validation", "VS Code": "Visual Studio Code", "XAMPP": "Cross-platform (X), Apache, MariaDB/MySQL, PHP, Perl", "XSS": "Cross-site scripting"};
+const ACR = {"API": "Application Programming Interface", "AWS": "Amazon Web Services", "CMS": "Content management system", "CRUD": "Create, Read, Update, Delete", "CSS": "Cascading Style Sheets", "DOM": "Document Object Model", "FR": "Functional requirement", "Hi-Fi": "High-fidelity", "HLD": "High-Level Design", "HTML": "HyperText Markup Language", "HTTP": "HyperText Transfer Protocol", "HTTPS": "HyperText Transfer Protocol Secure", "IDE": "Integrated Development Environment", "IIS": "Internet Information Services", "INVEST": "Independent, Negotiable, Valuable, Estimable, Small, Testable", "IP": "Internet Protocol", "JS": "JavaScript", "JSON": "JavaScript Object Notation", "LAMP": "Linux, Apache, MySQL, PHP", "LLD": "Low-Level Design", "Lo-Fi": "Low-fidelity", "MDN": "Mozilla Developer Network", "MERN": "MongoDB, Express, React, Node.js", "MFA": "Multi-factor authentication", "MoSCoW": "Must have, Should have, Could have, Won't have", "MVP": "Minimum Viable Product", "NFR": "Non-functional requirement", "NoSQL": "Not Only SQL", "OS": "Operating system", "OTP": "One-time password", "PDF": "Portable Document Format", "PDO": "PHP Data Objects", "PHP": "Hypertext Preprocessor", "PM": "Project manager", "PR": "Pull request", "QA": "Quality assurance", "RDBMS": "Relational Database Management System", "RE": "Requirements Engineering", "REST": "Representational State Transfer", "RTM": "Requirements Traceability Matrix", "SDLC": "Software Development Life Cycle", "SQL": "Structured Query Language", "SRS": "Software Requirements Specification", "TALL": "Tailwind, Alpine.js, Laravel, Livewire", "UI": "User interface", "URL": "Uniform Resource Locator", "V&V": "Verification and Validation", "VS Code": "Visual Studio Code", "XAMPP": "Cross-platform (X), Apache, MariaDB/MySQL, PHP, Perl", "XSS": "Cross-site scripting"};
 const ACRP = {"FRs": "FR", "NFRs": "NFR", "APIs": "API", "CMSs": "CMS", "UIs": "UI", "PMs": "PM", "PRs": "PR", "URLs": "URL", "IDEs": "IDE"};
 const ACRX = new RegExp('(^|[^\\w&.-])(' + Object.keys(ACR).concat(Object.keys(ACRP)).sort((a, b) => b.length - a.length).map(k => k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|') + ')(?![\\w&]|[-.]\\w)', 'g');
 const STOPW = new Set(['and', 'the', 'for', 'have']);
@@ -3519,8 +2957,8 @@ function gloss(...parts) {
 }
 const hsh = s => { let h = 5381; for (let i = 0; i < s.length; i++) h = (h * 33 + s.charCodeAt(i)) | 0; return (h >>> 0).toString(36); };
 const shuf = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
-const TOP = {sdlc: 'SDLC & requirements', backend: 'Backend basics', design: 'System design', vv: 'Construction & V&V', deploy: 'Deployment & maintenance', git: 'Local server & Git', html: 'HTML & CSS', js: 'JavaScript & DOM', php: 'PHP forms & sessions', sql: 'SQL & PDO', tbasic: 'Typography basics', tanat: 'Anatomy & spacing', tface: 'Typefaces & fonts', tmeas: 'Measurement units', tstd: 'Typographic standards'};
-const SUB = {web: ['sdlc', 'backend', 'design', 'vv', 'deploy', 'git', 'html', 'js', 'php', 'sql'], mm: ['tbasic', 'tanat', 'tface', 'tmeas', 'tstd']};
+const TOP = {sdlc: 'SDLC & requirements', backend: 'Backend basics', design: 'System design', vv: 'Construction & V&V', deploy: 'Deployment & maintenance', git: 'Local server & Git', html: 'HTML & CSS', js: 'JavaScript & DOM', php: 'PHP forms & sessions', sql: 'SQL & PDO'};
+const SUB = {web: ['sdlc', 'backend', 'design', 'vv', 'deploy', 'git', 'html', 'js', 'php', 'sql']};
 const SOF = {};
 for (const s in SUB) for (const t of SUB[s]) SOF[t] = s;
 const VIEWS = ['quiz', 'cards', 'notes', 'labs'];
